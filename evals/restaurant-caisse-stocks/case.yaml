@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: restaurant-caisse-stocks
+expected_outcome: |
+  Les trois fichiers du projet sont écrits avec des hypothèses marquées, une première version petite et centrée sur la douleur, les garde-fous concernés, et un premier message pour Claude Code.
