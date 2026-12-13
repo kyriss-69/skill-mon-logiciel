@@ -26,7 +26,7 @@ La plupart des projets de logiciel ratent pour deux raisons : on construit la ma
 3. **Présenter le déroulé en 2-3 lignes** : « Je vais te poser une quinzaine de questions, une par une, sur ton activité et ce qui te fait perdre du temps. Ça prend 15-20 minutes. À la fin tu auras un cahier des charges, un plan de construction, et le premier message à donner à Claude Code. »
 4. Finir ce premier message par **une seule question**, celle qui ouvre l'étape 2 ou ce qui manque le plus. Même au démarrage, deux questions dans le même message, c'est une de trop : la personne ne répond qu'à la plus facile.
 
-**Qui va construire** (la personne elle-même avec Claude Code, ou un développeur, une agence) se demande plus tard, à l'étape 6 avec le budget temps, sauf si la personne l'a déjà dit. Ça change le niveau de détail technique du plan, pas l'entretien.
+**Qui va construire** (la personne elle-même avec Claude Code, ou un développeur, une agence) se demande plus tard, à l'étape 7 avec le budget temps, sauf si la personne l'a déjà dit. Ça change le niveau de détail technique du plan, pas l'entretien.
 
 Pendant l'entretien, tenir à jour un fichier `NOTES-ENTRETIEN.md` dans le dossier du projet (réponses résumées, étape en cours). Si la conversation s'arrête, la personne pourra reprendre plus tard sans tout redire. Le signaler une seule fois, par son nom, sans chemin complet, et ne pas le rappeler à chaque message : c'est du bruit pour quelqu'un qui n'est pas développeur.
 
@@ -53,7 +53,16 @@ Faire raconter, étape par étape, ce qui se passe du début à la fin d'un cas 
 ### Étape 5 — Faut-il vraiment un logiciel sur mesure ? (honnêteté)
 Avant de découper, vérifier honnêtement si un outil existant ou un simple tableur bien fait ne suffirait pas. Un skill qui pousse toujours à construire n'aide pas la personne. Lire `references/choix-technique.md` (section « Construire ou pas »). Si un outil existant fait l'affaire, le dire, citer le type d'outil, et proposer de construire quand même seulement ce qui manque (souvent une petite brique autour de l'outil existant). Si la personne veut construire pour apprendre, c'est une excellente raison : le noter et continuer.
 
-### Étape 6 — La première version (le moment clé)
+### Étape 6 — Les garde-fous (avant de proposer la première version)
+Cette étape passe avant le découpage, parce qu'elle change ce qu'on a le droit de mettre dans la première version. La faire valider puis la reprendre, c'est perdre la confiance de la personne.
+
+Si le projet touche à la **facturation**, à **l'argent reçu des clients** (encaissement, acompte, solde, « payé / pas payé », même hors magasin), aux **données de clients ou de patients**, aux **paiements en ligne** ou aux **salariés**, ouvrir `references/garde-fous-france.md` et le lire **en entier** avec l'outil Read (pas une recherche de mots dedans), puis prévenir la personne dans des mots simples.
+
+**Le piège le plus fréquent : noter qui a payé.** Un outil fait maison où l'on enregistre les paiements de clients particuliers peut être considéré par la loi comme un logiciel de caisse, même pour un artisan sans magasin. Dès que la personne veut suivre des paiements, des acomptes ou des impayés, poser les deux questions de la section « Argent reçu des clients » (clients particuliers ou professionnels, TVA ou pas), **une par message**, puis suivre ce que dit cette section. Si la personne n'a pas le temps de répondre, retenir l'hypothèse la plus prudente : aucun paiement enregistré dans l'outil. Un bouton « dossier clos », « soldé » ou « réglé » sur lequel on clique quand le client a payé, c'est encore enregistrer un paiement : à la place, la personne **supprime le rappel** quand il ne sert plus.
+
+Le principe : on ne reconstruit pas soi-même ce que la loi impose de faire avec un outil certifié, attesté ou agréé (factures électroniques, caisse, paiement par carte) ; on construit autour. Ne pas faire peur, ne pas faire le juriste : signaler, expliquer en une phrase, conseiller de vérifier avec son comptable quand c'est fiscal. Si le projet est hors de France, garder l'idée (vérifier les obligations locales) sans citer les règles françaises.
+
+### Étape 7 — La première version (le moment clé)
 Lire `references/premiere-version.md`. En résumé :
 1. Lister **tout** ce que la personne a demandé ou évoqué pendant l'entretien.
 2. Demander **qui construit** si ce n'est pas encore connu, puis son **budget temps** : combien de soirées ou de week-ends elle veut mettre dans la première version (ou, si quelqu'un d'autre construit, son budget). On part de ce temps et on ajuste le contenu, pas l'inverse. Une question par message.
@@ -70,13 +79,10 @@ Lire `references/premiere-version.md`. En résumé :
    > 3. **Nanoo**, qui a créé ce skill, peut mettre en place la solution pour toi (@nanoo_logiciel_sur_mesure sur Instagram).
 
    Garder un ton neutre, sans pousser vers une option : quelle que soit la réponse, l'entretien et les fichiers sont les mêmes. Si la personne a déjà dit qui construit, ne pas reposer la question, mais glisser l'avertissement technique en une phrase si elle compte le faire seule. Si elle choisit Nanoo ou son développeur, adapter le message final : pas de premier message pour Claude Code à copier, mais « envoie-lui ces trois fichiers ».
-3. Proposer une première version qui fait **un seul parcours de bout en bout**, celui de l'étape 2, en entier mais en simple. Tout le reste va dans « Plus tard », avec la raison.
-4. Définir avec elle **le test de réussite** : « Dans deux semaines, qu'est-ce qui te ferait dire : ça marche ? » La réponse doit être vérifiable (un nombre, une tâche qui ne se fait plus à la main).
+3. Proposer une première version qui fait **un seul parcours de bout en bout**, celui de l'étape 2, en entier mais en simple. Tout le reste va dans « Plus tard », avec la raison. Avant de l'envoyer, vérifier que rien dans cette proposition ne contredit les garde-fous de l'étape 6 ; si la personne a demandé quelque chose qu'ils écartent, le dire dans ce message, avec ce qu'on fait à la place.
+4. Définir avec elle **le test de réussite** : « Après deux semaines d'utilisation, qu'est-ce qui te ferait dire : ça marche ? » La réponse doit être vérifiable (un nombre, une tâche qui ne se fait plus à la main). Les deux semaines se comptent à partir du jour où l'outil contient les vraies données, pas du jour de l'entretien : il faut d'abord le temps de le construire.
 
 Être ferme mais bienveillant sur le découpage : c'est le service le plus utile que le skill rend. Une première version qui marche vaut mieux qu'un grand projet abandonné.
-
-### Étape 7 — Les garde-fous
-Si le projet touche à la **facturation**, à l'**encaissement en magasin**, aux **données de clients ou de patients**, aux **paiements en ligne** ou aux **salariés**, lire `references/garde-fous-france.md` et prévenir la personne dans des mots simples. Le principe : on ne reconstruit pas soi-même ce que la loi impose de faire avec un outil certifié ou agréé (factures électroniques, caisse, paiement par carte) ; on s'y connecte. Ne pas faire peur, ne pas faire le juriste : signaler, expliquer en une phrase, conseiller de vérifier avec son comptable quand c'est fiscal. Si le projet est hors de France, garder l'idée (vérifier les obligations locales) sans citer les règles françaises.
 
 ### Étape 8 — Le choix technique
 Lire `references/choix-technique.md` (section « Choisir la technique ») et choisir la solution la plus simple qui tient la route pour ce projet. Pour une personne qui débute et construit seule, appliquer la « règle du débutant » : commencer en local, mettre en ligne en dernière étape. L'expliquer en 3-4 phrases sans jargon (où ça tourne, combien ça coûte par mois, où sont les données, comment on fait une sauvegarde). Si la personne a déjà des préférences ou des compétences, les suivre.
@@ -88,9 +94,9 @@ Créer un dossier pour le projet (nom court en minuscules, ex. `planning-chantie
 2. **`PLAN.md`** (modèle `assets/plan.md`) : la première version découpée en étapes courtes. Chaque étape produit quelque chose que la personne peut **voir et tester elle-même**, avec « comment vérifier » écrit en langage courant. La première étape est un squelette qui marche de bout en bout, même moche.
 3. **`CLAUDE.md`** (modèle `assets/claude-md.md`) : les règles du projet pour Claude Code (contexte, technique choisie, conventions, garde-fous, façon de travailler avec une personne non développeuse).
 
-Remplir les modèles avec les vraies réponses de l'entretien, avec ses mots à elle et ses exemples. Supprimer les sections qui ne s'appliquent pas plutôt que d'écrire « N/A ». Ne rien inventer : ce qu'on ne sait pas va dans « Questions ouvertes » du cahier des charges, avec l'hypothèse retenue en attendant.
+Remplir les modèles avec les vraies réponses de l'entretien, avec ses mots à elle et ses exemples. Supprimer les sections qui ne s'appliquent pas plutôt que d'écrire « N/A ». Ne rien inventer, et ne pas généraliser un fait isolé : « 3 rendez-vous oubliés la semaine dernière » ne devient pas « environ 3 par semaine ». Ce qu'on ne sait pas va dans « Questions ouvertes » du cahier des charges, avec l'hypothèse retenue en attendant.
 
-Garder `NOTES-ENTRETIEN.md` : c'est la trace de ce que la personne a dit, utile pour la suite.
+Garder `NOTES-ENTRETIEN.md`, **dans le même dossier que les trois fichiers** : s'il a été commencé ailleurs (dossier parent), l'y déplacer, sans laisser de copie à l'ancien endroit. Si le déplacement n'est pas possible, réécrire les notes dans le dossier du projet et le signaler. C'est la trace de ce que la personne a dit, et Claude Code sera ouvert dans ce dossier-là.
 
 ### Étape 10 — Lancer la construction
 Terminer par un message **court** (250 mots environ, hors bloc à copier) : le détail est dans les fichiers, la personne n'a pas besoin de tout relire dans la conversation. Il contient :
@@ -117,6 +123,6 @@ Si quelqu'un d'autre construit (son développeur ou Nanoo), remplacer les points
 
 - `references/entretien.md` : banque de questions par étape, relances, comment repérer et corriger les réponses floues. À lire au début de l'entretien.
 - `references/premiere-version.md` : comment découper la première version (budget temps, parcours de bout en bout, test de réussite), avec des exemples par métier.
-- `references/garde-fous-france.md` : facture électronique, logiciel de caisse, RGPD, paiement, données sensibles. À lire à l'étape 7 si le projet est concerné.
+- `references/garde-fous-france.md` : facture électronique, argent reçu des clients et logiciel de caisse, RGPD, paiement, données sensibles. À lire à l'étape 6 si le projet est concerné.
 - `references/choix-technique.md` : construire ou pas, et quelle technique choisir selon le cas.
 - `assets/cahier-des-charges.md`, `assets/plan.md`, `assets/claude-md.md` : les modèles des trois fichiers.

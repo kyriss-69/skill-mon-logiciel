@@ -1,0 +1,9 @@
+Salut, je suis électricien, j'ai une idée d'appli pour ma boîte
+Je suis à mon compte, tout seul. Je m'en servirais sur mon ordi le soir.
+En général je perds pas mal de temps avec les paiements, ce serait bien d'avoir un truc qui gère ça
+La semaine dernière je me suis rendu compte que Mme Roux m'avait jamais payé le solde d'un tableau électrique, 480 €, fini en septembre. J'avais oublié de la relancer.
+Je note sur un cahier les acomptes et les soldes reçus, en chèque, espèces ou virement. Je regarde le cahier une fois par mois, une heure à peu près. Une seule chose : savoir qui m'a pas payé.
+Oui c'est ça. Je note le nom, le chantier, le montant, l'acompte reçu, le solde. Exemple : Roux, tableau, 1200 €, acompte 720 en espèces, reste 480. Y a que moi qui touche au cahier. Mes clients c'est que des particuliers.
+Oui je mets de la TVA sur mes factures, je les fais dans Word. Devis signé, acompte, travaux, facture, puis j'attends le solde. Ça coince à la fin, j'oublie de relancer. Je veux cocher acompte reçu et solde reçu dans l'outil, avec le mode de paiement.
+Je veux quand même construire quelque chose, j'ai 2 week-ends et je le fais moi-même avec Claude Code. Je débute.
+Oui ok pour ta proposition. Ça marche si aucun chantier fini depuis plus de 30 jours est resté sans que je vérifie et que je relance. J'ai plus le temps pour d'autres questions, écris les fichiers.

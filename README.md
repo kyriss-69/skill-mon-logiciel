@@ -18,7 +18,7 @@ Fait par **Nanoo** ([@nanoo_logiciel_sur_mesure](https://www.instagram.com/nanoo
 - **Il part de ton vrai problème**, avec des questions sur ce qui s'est réellement passé (la méthode *The Mom Test*), pas sur ce que tu « aimerais bien ».
 - **Il coupe la première version** pour qu'elle tienne dans le temps que tu as (inspiré de *Shape Up* et du *User Story Mapping*). C'est là que la plupart des projets ratent.
 - **Il est honnête** : si un outil existant fait déjà l'affaire, il te le dit.
-- **Il connaît les pièges français** : facture électronique obligatoire, logiciel de caisse certifié, RGPD, données de santé. Il ne te fera pas recoder ce que la loi impose de faire avec un outil agréé.
+- **Il connaît les pièges français** : facture électronique obligatoire, règle du logiciel de caisse (qui touche aussi les outils maison où l'on note qui a payé), RGPD, données de santé. Il ne te fera pas recoder ce que la loi impose de faire avec un outil agréé.
 - **Zéro jargon**, en français.
 
 ## Installation
@@ -58,12 +58,17 @@ Crée un dossier vide pour ton projet, ouvre une **nouvelle** conversation Claud
 
 ## Bon à savoir
 
-- Le skill ne remplace pas un comptable ni un juriste : quand ton projet touche aux factures, à la caisse ou aux données sensibles, il te le signale et te dit qui consulter. Les règles citées sont à jour au 6 décembre 2026.
+- Le skill ne remplace pas un comptable ni un juriste : quand ton projet touche aux factures, à la caisse ou aux données sensibles, il te le signale et te dit qui consulter. Les règles fiscales citées ont été vérifiées le 13 décembre 2026.
 - Tes réponses restent dans ton dossier (`NOTES-ENTRETIEN.md`) : tu peux t'arrêter et reprendre plus tard.
 
 ## Tests
 
-Le dossier `evals/` contient les cas de test utilisés pour mettre au point le skill (un plombier, un restaurant, une coiffeuse), au format de `claude plugin eval`. Tu n'en as pas besoin pour utiliser le skill.
+Tu n'en as pas besoin pour utiliser le skill.
+
+- `evals/` : les cas notés automatiquement (un plombier, un restaurant, une coiffeuse, un électricien qui veut suivre ses paiements, et le premier message de l'entretien). À lancer depuis la racine du dépôt avec `claude plugin eval . --allow-tools Write Edit Bash`.
+- `tests/rejouer-entretien.sh` : rejoue un entretien complet, question par question, avec les réponses de `tests/electricien.txt`. Le résultat est à relire soi-même.
+
+Les deux utilisent ton propre compte Claude.
 
 ## Licence
 

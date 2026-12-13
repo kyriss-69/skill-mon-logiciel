@@ -62,9 +62,16 @@ But de l'étape : pouvoir écrire « Aujourd'hui, [qui] perd [combien] à [faire
 - Qui intervient à chaque étape ?
 - Est-ce qu'il faut prévenir quelqu'un à un moment (un client, un collègue) ? Comment tu le fais aujourd'hui ?
 
-### Étape 6 — Première version (voir aussi `premiere-version.md`)
+### Étape 6 — Les garde-fous (voir `garde-fous-france.md`)
+Seulement si la personne veut suivre des paiements, des acomptes, des impayés ou des cotisations, une question par message :
+- Tes clients sont plutôt des particuliers, des professionnels, ou les deux ? *(choix multiple)*
+- Si elle a des clients particuliers : sur tes factures, tu mets de la TVA, ou il y a écrit « TVA non applicable » ? *(choix multiple, avec « je ne sais pas »)*
+
+Ne pas les reposer si la personne l'a déjà dit en parlant de son activité.
+
+### Étape 7 — Première version (voir aussi `premiere-version.md`)
 - Combien de temps tu veux mettre dans une première version ? *(choix : un week-end, 2-3 week-ends, un mois de soirées, plus)*
-- Dans deux semaines d'utilisation, qu'est-ce qui te ferait dire « ça marche » ? (ex. « je n'ai plus de devis oublié », « je fais mon planning en 10 minutes au lieu d'une heure »)
+- Après deux semaines d'utilisation, qu'est-ce qui te ferait dire « ça marche » ? (ex. « je n'ai plus de devis oublié », « je fais mon planning en 10 minutes au lieu d'une heure »)
 - Il y a des contraintes à respecter ? (un logiciel de compta à garder, pas de réseau sur les chantiers, un budget mensuel maximum)
 
 ## Reformulation de fin d'étape
@@ -83,5 +90,7 @@ Cinq questions seulement, dans cet ordre :
 3. Qui utiliserait l'outil, et sur quel appareil ?
 4. Si l'outil ne faisait qu'une seule chose, laquelle ?
 5. Combien de temps tu veux mettre dans une première version ?
+
+Si les réponses parlent de paiements, d'acomptes ou d'impayés, appliquer l'hypothèse prudente de `garde-fous-france.md` (aucun paiement enregistré dans l'outil) et le dire dans le message final.
 
 Puis écrire les fichiers en marquant clairement les hypothèses dans « Questions ouvertes ».

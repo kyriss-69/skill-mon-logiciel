@@ -1,6 +1,6 @@
 # [Nom du projet]
 
-[Une phrase : ce que fait l'outil, pour qui.] Détail complet dans `CAHIER-DES-CHARGES.md`, étapes dans `PLAN.md`.
+[Une phrase : ce que fait l'outil, pour qui.] Détail complet dans `CAHIER-DES-CHARGES.md`, étapes dans `PLAN.md`, réponses d'origine de la personne dans `NOTES-ENTRETIEN.md`.
 
 ## La personne avec qui tu travailles
 - [Prénom/activité]. [Niveau technique : ex. « pas développeur, découvre Claude Code »].
@@ -19,11 +19,13 @@
 ## Technique choisie
 - [ex. « Application web locale : Python 3 + Flask, base SQLite dans `data/app.db`, pages HTML simples. »]
 - Lancer : [commande]
+- Accès : [par défaut « l'outil ne répond qu'à cet ordinateur (`127.0.0.1`), jamais au reste du Wi-Fi » ; si le téléphone est prévu, « accès depuis le Wi-Fi privé, avec mot de passe »]. Ne l'ouvre pas à d'autres appareils sans mot de passe, même pour un test.
 - N'ajoute aucun outil, service en ligne ou dépendance sans l'expliquer et sans son accord : chaque pièce en plus est une panne qu'elle ne saura pas réparer seule.
 
 ## Garde-fous
 - [ex. « Ne génère pas de factures officielles : l'outil suit ce qui reste à facturer, la facture part du logiciel de facturation agréé. »]
 - [ex. « Ne stocke jamais de numéro de carte bancaire. »]
+- [si des clients particuliers et de la TVA, ou si on ne sait pas : « N'enregistre aucun paiement reçu : ni montant, ni date, ni mode de paiement, ni case "payé" ou "acompte reçu". La loi y verrait un logiciel de caisse, qui doit être certifié ou attesté. Si la personne le demande, explique-lui pourquoi et renvoie vers son comptable. »]
 - Données personnelles : ne collecte que les champs listés dans le cahier des charges ; prévois de pouvoir supprimer une fiche.
 - Ne supprime jamais de données réelles sans demander. La sauvegarde doit marcher avant d'importer les vraies données.
 

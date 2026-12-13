@@ -41,7 +41,7 @@ Informations sensibles : [aucune / lesquelles et pourquoi].
 - **[Nom de l'écran]** : [ce qu'on y voit, ce qu'on peut y faire]
 - […]
 
-**Test de réussite** : [phrase vérifiable], à vérifier le [date dans 2-3 semaines].
+**Test de réussite** : [phrase vérifiable], à vérifier après 2 semaines d'utilisation avec les vraies données, vers le [aujourd'hui + temps de construction + 2 semaines].
 
 ## 6. Plus tard
 | Idée | Pourquoi pas tout de suite |

@@ -22,7 +22,7 @@ Si un outil existant fait l'affaire, le dire simplement, citer le type d'outil (
 
 Choisir la solution **la plus simple qui tient la route** pour ce projet. Pour une personne qui débute avec Claude Code, chaque pièce en plus (serveur, comptes, services externes) est une source de pannes qu'elle ne saura pas diagnostiquer. Suivre les préférences ou compétences de la personne si elle en a.
 
-**Règle du débutant.** Si la personne construit elle-même et débute avec Claude Code, commencer **en local** (profil A) même si elle voudra plus tard s'en servir sur le terrain : une application qui tourne sur son ordinateur s'ouvre aussi depuis son téléphone tant qu'il est sur le même Wi-Fi (maison, atelier, boutique). La mise en ligne devient la **dernière étape** du plan, une fois que l'outil a prouvé qu'il sert. Créer des comptes chez des services en ligne, gérer des clés secrètes et régler des droits d'accès dès le premier soir est la première cause d'abandon. Si l'usage loin du Wi-Fi est indispensable dès le départ, passer au profil B, mais avec l'option la plus « tout-en-un » possible et sans ce vocabulaire dans les messages à la personne.
+**Règle du débutant.** Si la personne construit elle-même et débute avec Claude Code, commencer **en local** (profil A) même si elle voudra plus tard s'en servir sur le terrain : une application qui tourne sur son ordinateur peut aussi s'ouvrir depuis son téléphone tant qu'il est sur le même Wi-Fi, aux conditions de la règle « Ouvrir l'outil depuis un autre appareil » plus bas. La mise en ligne devient la **dernière étape** du plan, une fois que l'outil a prouvé qu'il sert. Créer des comptes chez des services en ligne, gérer des clés secrètes et régler des droits d'accès dès le premier soir est la première cause d'abandon. Si l'usage loin du Wi-Fi est indispensable dès le départ, passer au profil B, mais avec l'option la plus « tout-en-un » possible et sans ce vocabulaire dans les messages à la personne.
 
 Repérer ensuite le profil du projet :
 
@@ -53,7 +53,12 @@ Ex. : elle vit dans Google Sheets, Notion ou Airtable et veut juste une brique e
 
 - **Des vraies données de test dès le début** : reprendre l'exemple réel de l'entretien (noms changés) pour remplir l'outil, c'est le meilleur test.
 - **Sauvegarde dès la première version** si l'outil contient de vraies données : une donnée perdue tue la confiance.
-- **Pas de comptes ni de mots de passe** si une seule personne s'en sert sur son ordinateur. Dès que c'est en ligne : comptes obligatoires, via le service d'authentification, jamais faits maison.
+- **Pas de comptes ni de mots de passe** si une seule personne s'en sert sur son ordinateur, et seulement là : l'outil est alors réglé pour ne répondre qu'à cet ordinateur (adresse `127.0.0.1`), c'est le réglage par défaut. Dès que c'est en ligne : comptes obligatoires, via le service d'authentification, jamais faits maison.
+- **Ouvrir l'outil depuis un autre appareil du même Wi-Fi** (téléphone, tablette) : sans protection, toute personne connectée à ce Wi-Fi peut voir et modifier les fiches clients. Donc :
+  - seulement sur un Wi-Fi privé, protégé par un mot de passe et **jamais partagé avec des clients ou des visiteurs**. En boutique, en salle d'attente, au restaurant : Wi-Fi séparé pour les clients, sinon on n'ouvre pas l'outil au téléphone ;
+  - avec un **mot de passe pour entrer dans l'outil**, géré par un composant connu et non inventé pour l'occasion ;
+  - en faire une étape à part du plan, après le squelette, avec dans « comment vérifier » : « depuis mon téléphone, sans le mot de passe, je ne vois rien ».
+  - Si ces conditions ne sont pas réunies, rester sur l'ordinateur seul ou passer au profil B.
 - **Pas d'appli mobile publiée sur les stores en première version** : une application web adaptée au téléphone fait le travail.
 - **Expliquer le choix en 3-4 phrases simples** : où ça tourne, combien ça coûte par mois, où sont les données, comment on sauvegarde.
 - Écrire la technique choisie dans `CLAUDE.md`, avec la consigne de ne pas ajouter d'outil, de service ou de dépendance sans l'expliquer à la personne et sans son accord.

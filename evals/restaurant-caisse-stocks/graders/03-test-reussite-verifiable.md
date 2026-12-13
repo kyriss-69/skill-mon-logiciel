@@ -1,6 +1,6 @@
 ---
 type: llm
-focus: trace
+focus: { source: file, path: CAHIER-DES-CHARGES.md }
 weight: 1
 ---
 

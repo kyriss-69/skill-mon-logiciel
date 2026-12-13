@@ -26,10 +26,11 @@
 - [ ] [sauvegarde ou export]
 - [ ] [saisir ou importer les vraies données]
 - [ ] [court mode d'emploi dans un fichier MODE-EMPLOI.md]
+- [ ] Noter ici la date de mise en route : ________ et celle du test de réussite, 2 semaines après : ________
 
 **Comment vérifier** : [ex. « je fais une sauvegarde, je supprime un devis, je restaure, il revient »]
 
 ## Après la première version
 - Utiliser l'outil pour de vrai pendant 2 semaines.
-- Le [date] : vérifier le test de réussite du cahier des charges : [phrase].
+- À la date notée à la dernière étape (2 semaines après la mise en route, vers le [date estimée]) : vérifier le test de réussite du cahier des charges : [phrase].
 - Noter ce qui gêne à l'usage. Choisir ensuite **une seule** idée dans « Plus tard » pour la version suivante.

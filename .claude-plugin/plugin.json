@@ -1,0 +1,8 @@
+{
+  "name": "mon-logiciel",
+  "version": "1.1.0",
+  "description": "De l'idée floue au logiciel prêt à construire : entretien guidé en français, puis cahier des charges, plan et CLAUDE.md.",
+  "author": { "name": "Nanoo" },
+  "license": "MIT",
+  "skills": ["./mon-logiciel/"]
+}
