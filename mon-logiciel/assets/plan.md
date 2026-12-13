@@ -9,8 +9,10 @@
 
 - [ ] [tâche concrète]
 - [ ] [tâche concrète]
+- [ ] [si l'outil tourne sur l'ordinateur : un fichier à double-cliquer pour le lancer (Mac ou Windows), qui installe ce qui manque la première fois]
+- [ ] Les données sont exclues de git (`.gitignore`) avant le premier commit
 
-**Comment vérifier (toi-même)** : [ex. « je lance l'outil avec la commande donnée par Claude, j'ouvre l'adresse indiquée dans mon navigateur, je vois la liste avec les 3 devis d'exemple »]
+**Comment vérifier (toi-même)** : [ex. « je double-clique sur le fichier de lancement, j'ouvre l'adresse indiquée dans mon navigateur, je vois la liste avec les 3 devis d'exemple »]
 
 ## Étape 2 — [Nom]
 **But** : [ce que l'utilisateur peut faire à la fin de l'étape, une phrase]

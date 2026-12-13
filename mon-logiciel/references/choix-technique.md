@@ -29,6 +29,8 @@ Repérer ensuite le profil du projet :
 ### Profil A — Une seule personne, un seul ordinateur
 Ex. : suivi de devis d'un artisan seul, fiche clients d'un coach, outil perso.
 - **Proposition** : une petite application web qui tourne sur l'ordinateur de la personne et s'ouvre dans son navigateur. Les données sont dans un seul fichier sur son disque (base SQLite). Un seul langage, peu de dépendances (par exemple Python avec Flask, ou Node.js avec Express, et des pages HTML simples).
+- **Lancement** : dès l'étape 1, un fichier à **double-cliquer**, sans commande à taper : `lancer.command` sur Mac, `lancer.bat` sur Windows (les deux si on ne sait pas). Sur Mac, le rendre exécutable (`chmod +x lancer.command`), sinon le double-clic échoue. La première fois, il installe ce qui manque dans le dossier du projet (pour Python : un environnement `.venv`, créé avec `python3` sur Mac et `py` sur Windows) ; ensuite il lance l'outil et affiche l'adresse à ouvrir. Si Python ou Node.js n'est pas installé sur l'ordinateur, il le dit en français, avec quoi faire.
+- **Adresse** : choisir un port comme 5050. **Pas le port 5000**, celui de Flask par défaut : sur les Mac récents il est déjà pris par le système (réception AirPlay), et l'outil ne démarre pas ou affiche une page vide.
 - **Coût** : 0 €.
 - **Sauvegarde** : copier le fichier de données (prévoir un bouton ou une commande « sauvegarder » dès la première version, et conseiller une copie automatique vers un disque externe ou un dossier synchronisé).
 - **Limite** : pas accessible depuis le téléphone hors de la maison. Si ça devient nécessaire, passage au profil B plus tard.
@@ -52,6 +54,7 @@ Ex. : elle vit dans Google Sheets, Notion ou Airtable et veut juste une brique e
 ## Règles valables pour tous les profils
 
 - **Des vraies données de test dès le début** : reprendre l'exemple réel de l'entretien (noms changés) pour remplir l'outil, c'est le meilleur test.
+- **Les données des clients ne vont jamais dans git** : avant le premier commit, un fichier `.gitignore` exclut le dossier des données (`data/`), les sauvegardes, les exports et les fichiers de mots de passe ou de clés (`.env`). Git garde tout l'historique : une fiche client enregistrée une fois y reste, même effacée ensuite.
 - **Sauvegarde dès la première version** si l'outil contient de vraies données : une donnée perdue tue la confiance.
 - **Pas de comptes ni de mots de passe** si une seule personne s'en sert sur son ordinateur, et seulement là : l'outil est alors réglé pour ne répondre qu'à cet ordinateur (adresse `127.0.0.1`), c'est le réglage par défaut. Dès que c'est en ligne : comptes obligatoires, via le service d'authentification, jamais faits maison.
 - **Ouvrir l'outil depuis un autre appareil du même Wi-Fi** (téléphone, tablette) : sans protection, toute personne connectée à ce Wi-Fi peut voir et modifier les fiches clients. Donc :

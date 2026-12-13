@@ -24,7 +24,7 @@ Ce que ça coûte : [temps par semaine, argent, clients perdus, stress — chiff
 ## 4. Les informations à gérer
 | Quoi | Exemple réel | Qui la saisit | Qui la consulte |
 |---|---|---|---|
-| [Client] | [Mme D., 12 rue…, 06…] | [moi] | [moi, l'apprenti] |
+| [Client] | [nom et coordonnées inventés : « Mme Martin, 12 rue des Lilas »] | [moi] | [moi, l'apprenti] |
 
 Informations sensibles : [aucune / lesquelles et pourquoi].
 

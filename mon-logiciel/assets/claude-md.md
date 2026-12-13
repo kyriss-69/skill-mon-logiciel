@@ -14,11 +14,13 @@
 - Ne construis rien qui est dans « Plus tard » du cahier des charges, même si ça paraît rapide. Si une idée te semble utile, propose-la, ne la code pas.
 - Utilise les exemples réels du cahier des charges comme données de test.
 - Garde le code simple et lisible : peu de fichiers, peu de dépendances, pas d'abstraction « pour plus tard ».
+- Avant le tout premier commit, crée un `.gitignore` qui exclut les données (`data/`), les sauvegardes, les exports et `.env`, et vérifie avec `git status` qu'aucune donnée de client n'est incluse. Si git n'est pas installé ou pas initialisé, occupe-t'en en l'expliquant en une phrase.
 - Fais un commit git à la fin de chaque étape qui marche, avec un message en français qui dit ce que la personne peut faire de nouveau.
 
 ## Technique choisie
 - [ex. « Application web locale : Python 3 + Flask, base SQLite dans `data/app.db`, pages HTML simples. »]
-- Lancer : [commande]
+- Ordinateur de la personne : [Mac / Windows / pas encore su].
+- Lancer : double-clic sur [`lancer.command` sur Mac / `lancer.bat` sur Windows], créé dès l'étape 1, qui installe ce qui manque la première fois. Adresse : [http://127.0.0.1:5050] (pas le port 5000, souvent déjà pris sur Mac).
 - Accès : [par défaut « l'outil ne répond qu'à cet ordinateur (`127.0.0.1`), jamais au reste du Wi-Fi » ; si le téléphone est prévu, « accès depuis le Wi-Fi privé, avec mot de passe »]. Ne l'ouvre pas à d'autres appareils sans mot de passe, même pour un test.
 - N'ajoute aucun outil, service en ligne ou dépendance sans l'expliquer et sans son accord : chaque pièce en plus est une panne qu'elle ne saura pas réparer seule.
 
@@ -26,6 +28,7 @@
 - [ex. « Ne génère pas de factures officielles : l'outil suit ce qui reste à facturer, la facture part du logiciel de facturation agréé. »]
 - [ex. « Ne stocke jamais de numéro de carte bancaire. »]
 - [si des clients particuliers et de la TVA, ou si on ne sait pas : « N'enregistre aucun paiement reçu : ni montant, ni date, ni mode de paiement, ni case "payé" ou "acompte reçu". La loi y verrait un logiciel de caisse, qui doit être certifié ou attesté. Si la personne le demande, explique-lui pourquoi et renvoie vers son comptable. »]
+- N'écris jamais le vrai nom ou les coordonnées d'un client dans le code, les exemples, les fichiers `.md` ou les messages de commit : noms inventés seulement.
 - Données personnelles : ne collecte que les champs listés dans le cahier des charges ; prévois de pouvoir supprimer une fiche.
 - Ne supprime jamais de données réelles sans demander. La sauvegarde doit marcher avant d'importer les vraies données.
 

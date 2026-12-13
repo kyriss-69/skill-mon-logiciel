@@ -28,7 +28,7 @@ La plupart des projets de logiciel ratent pour deux raisons : on construit la ma
 
 **Qui va construire** (la personne elle-même avec Claude Code, ou un développeur, une agence) se demande plus tard, à l'étape 7 avec le budget temps, sauf si la personne l'a déjà dit. Ça change le niveau de détail technique du plan, pas l'entretien.
 
-Pendant l'entretien, tenir à jour un fichier `NOTES-ENTRETIEN.md` dans le dossier du projet (réponses résumées, étape en cours). Si la conversation s'arrête, la personne pourra reprendre plus tard sans tout redire. Le signaler une seule fois, par son nom, sans chemin complet, et ne pas le rappeler à chaque message : c'est du bruit pour quelqu'un qui n'est pas développeur.
+Pendant l'entretien, tenir à jour un fichier `NOTES-ENTRETIEN.md` dans le dossier du projet (réponses résumées, étape en cours, noms de clients remplacés par des noms inventés). Si la conversation s'arrête, la personne pourra reprendre plus tard sans tout redire. Le signaler une seule fois, par son nom, sans chemin complet, et ne pas le rappeler à chaque message : c'est du bruit pour quelqu'un qui n'est pas développeur.
 
 ## Le déroulé
 
@@ -45,7 +45,7 @@ Trouver la douleur réelle, avec un cas vécu :
 Creuser jusqu'à pouvoir écrire une phrase du type : « Aujourd'hui, [qui] perd [combien] à [faire quoi] parce que [cause] ». Si la personne ne trouve aucun cas réel, le dire franchement : sans douleur réelle, le logiciel risque de ne jamais servir. Proposer de repartir d'un autre problème.
 
 ### Étape 3 — Les informations (2-3 questions)
-Ce que la personne note, cherche et retrouve souvent (clients, chantiers, produits, rendez-vous, stocks…), avec **un exemple réel** (noms changés si elle veut) : c'est cet exemple qui permettra plus tard de tester l'outil avec de vraies données. Qui ajoute ou modifie ces infos. Y a-t-il des données sensibles (santé, argent, pièces d'identité, mineurs).
+Ce que la personne note, cherche et retrouve souvent (clients, chantiers, produits, rendez-vous, stocks…), avec **un exemple réel** : c'est cet exemple qui permettra plus tard de tester l'outil avec de vraies données. Qui ajoute ou modifie ces infos. Y a-t-il des données sensibles (santé, argent, pièces d'identité, mineurs).
 
 ### Étape 4 — Le parcours (2-3 questions)
 Faire raconter, étape par étape, ce qui se passe du début à la fin d'un cas typique (de la demande du client jusqu'au paiement, de la commande à la livraison…). Repérer l'étape où ça coince, où ça s'oublie, où on recopie la même info deux fois. C'est souvent là que se trouve la première version.
@@ -87,6 +87,8 @@ Lire `references/premiere-version.md`. En résumé :
 ### Étape 8 — Le choix technique
 Lire `references/choix-technique.md` (section « Choisir la technique ») et choisir la solution la plus simple qui tient la route pour ce projet. Pour une personne qui débute et construit seule, appliquer la « règle du débutant » : commencer en local, mettre en ligne en dernière étape. L'expliquer en 3-4 phrases sans jargon (où ça tourne, combien ça coûte par mois, où sont les données, comment on fait une sauvegarde). Si la personne a déjà des préférences ou des compétences, les suivre.
 
+Si l'outil tourne sur son ordinateur, demander **« C'est un Mac ou un PC Windows ? »** (sauf si c'est déjà connu) : l'installation et le lancement en dépendent. Sans réponse, le mettre dans les questions ouvertes et prévoir les deux.
+
 ### Étape 9 — Écrire les fichiers
 Créer un dossier pour le projet (nom court en minuscules, ex. `planning-chantiers`), sauf si on est déjà dans un dossier vide prévu pour ça. Y écrire, en suivant les modèles de `assets/` :
 
@@ -94,7 +96,9 @@ Créer un dossier pour le projet (nom court en minuscules, ex. `planning-chantie
 2. **`PLAN.md`** (modèle `assets/plan.md`) : la première version découpée en étapes courtes. Chaque étape produit quelque chose que la personne peut **voir et tester elle-même**, avec « comment vérifier » écrit en langage courant. La première étape est un squelette qui marche de bout en bout, même moche.
 3. **`CLAUDE.md`** (modèle `assets/claude-md.md`) : les règles du projet pour Claude Code (contexte, technique choisie, conventions, garde-fous, façon de travailler avec une personne non développeuse).
 
-Remplir les modèles avec les vraies réponses de l'entretien, avec ses mots à elle et ses exemples. Supprimer les sections qui ne s'appliquent pas plutôt que d'écrire « N/A ». Ne rien inventer, et ne pas généraliser un fait isolé : « 3 rendez-vous oubliés la semaine dernière » ne devient pas « environ 3 par semaine ». Ce qu'on ne sait pas va dans « Questions ouvertes » du cahier des charges, avec l'hypothèse retenue en attendant.
+Remplir les modèles avec les vraies réponses de l'entretien, avec ses mots à elle et ses exemples. Supprimer les sections qui ne s'appliquent pas plutôt que d'écrire « N/A ». **Ne jamais écrire le vrai nom, l'adresse, le téléphone ou l'e-mail d'un client** dans ces fichiers ni dans les notes : remplacer par un nom inventé (« Mme Martin ») en gardant la situation et les chiffres, et le dire à la personne en une phrase. Ces fichiers sont envoyés à un prestataire ou mis en ligne plus facilement qu'on ne le croit.
+
+Ne rien inventer d'autre, et ne pas généraliser un fait isolé : « 3 rendez-vous oubliés la semaine dernière » ne devient pas « environ 3 par semaine ». Ce qu'on ne sait pas va dans « Questions ouvertes » du cahier des charges, avec l'hypothèse retenue en attendant.
 
 Garder `NOTES-ENTRETIEN.md`, **dans le même dossier que les trois fichiers** : s'il a été commencé ailleurs (dossier parent), l'y déplacer, sans laisser de copie à l'ancien endroit. Si le déplacement n'est pas possible, réécrire les notes dans le dossier du projet et le signaler. C'est la trace de ce que la personne a dit, et Claude Code sera ouvert dans ce dossier-là.
 

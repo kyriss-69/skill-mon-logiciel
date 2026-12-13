@@ -48,11 +48,11 @@ cp -R skill-mon-logiciel/mon-logiciel ~/.claude/skills/
 
 ## Utilisation
 
-Crée un dossier vide pour ton projet, ouvre une **nouvelle** conversation Claude Code dans ce dossier, et dis simplement :
+Crée un dossier vide pour ton projet, ouvre une **nouvelle** conversation Claude Code dans ce dossier, et écris :
 
-> J'ai une idée de logiciel pour mon activité, aide-moi à la cadrer.
+> /mon-logiciel J'ai une idée de logiciel pour mon activité, aide-moi à la cadrer.
 
-(ou tape `/mon-logiciel`).
+Commence bien par `/mon-logiciel` : sans ça, Claude peut se mettre à coder tout de suite, sans passer par les questions.
 
 À un moment, il te demandera qui va construire l'outil. Tu peux le faire toi-même avec Claude Code (c'est faisable sans être développeur, mais ça reste technique), le confier à ton développeur, ou me demander de le mettre en place pour toi.
 

@@ -51,7 +51,7 @@ But de l'étape : pouvoir écrire « Aujourd'hui, [qui] perd [combien] à [faire
 
 ### Étape 3 — Les informations
 - Qu'est-ce que tu notes et retrouves souvent ? (ex. « les clients, leurs adresses, les chantiers en cours, le matériel commandé »)
-- Prends un exemple réel d'hier ou de la semaine dernière : qu'est-ce que tu as noté exactement ? (noms changés si tu veux)
+- Prends un exemple réel d'hier ou de la semaine dernière : qu'est-ce que tu as noté exactement ? (tu peux changer les noms ; sinon, les remplacer soi-même par des noms inventés dans les notes et les fichiers)
 - Qui ajoute ou modifie ces informations ? Qui doit seulement les lire ?
 - Il y a des infos sensibles là-dedans ? (santé, argent, papiers d'identité, enfants)
 - Tu as déjà ces infos quelque part (un fichier Excel, un ancien logiciel) qu'il faudrait reprendre ?
@@ -73,6 +73,9 @@ Ne pas les reposer si la personne l'a déjà dit en parlant de son activité.
 - Combien de temps tu veux mettre dans une première version ? *(choix : un week-end, 2-3 week-ends, un mois de soirées, plus)*
 - Après deux semaines d'utilisation, qu'est-ce qui te ferait dire « ça marche » ? (ex. « je n'ai plus de devis oublié », « je fais mon planning en 10 minutes au lieu d'une heure »)
 - Il y a des contraintes à respecter ? (un logiciel de compta à garder, pas de réseau sur les chantiers, un budget mensuel maximum)
+
+### Étape 8 — La technique
+- Ton ordinateur, c'est un Mac ou un PC Windows ? *(choix multiple ; seulement si l'outil tourne sur son ordinateur)*
 
 ## Reformulation de fin d'étape
 
